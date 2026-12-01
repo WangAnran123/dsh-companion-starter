@@ -1,0 +1,21 @@
+{
+  "name": "dsh-companion-onboard",
+  "version": "1.3.3",
+  "private": true,
+  "type": "module",
+  "description": "Guided setup for a local AI companion on DeepSeek Harness: persona/memory files, QQ channel plugins, environment doctor, video and learning tools.",
+  "main": "dsh-plugin/index.js",
+  "exports": {
+    ".": "./dsh-plugin/index.js"
+  },
+  "files": [
+    "dsh-plugin"
+  ],
+  "keywords": ["dsh", "dsh-plugin", "dsh-bundle", "ai-companion"],
+  "license": "MIT",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

@@ -5,6 +5,23 @@
 > 把你自己的「AI 伙伴」搭起来：桌面大脑 + QQ + 语音 + 记忆 + 文件推送。
 > 仓库只给**结构和胶水**，人格和记忆是空模板，填成你自己的。
 
+## 装成 DSH 插件（可选，推荐先试这个）
+
+仓库根就是一个可安装的 DSH bundle（`dsh.bundle` + `cordis.patch.yml`），三种装法任选：
+
+```powershell
+# A. 从 GitHub 装（DSH 设置 → 插件 → 添加插件，粘贴仓库地址）
+https://github.com/WangAnran123/dsh-companion-starter
+
+# B. 本地目录装（已经 clone / 解压到本地时）
+D:\tools\dsh-companion-starter
+
+# C. 命令行
+dsh plugin --profile desktop add github:WangAnran123/dsh-companion-starter
+```
+
+装完重启 DSH，工具列表里会出现 `companion_*`（40 个）。
+
 ## 三步就能跑（Windows）
 
 ```powershell
